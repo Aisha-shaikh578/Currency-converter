@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Convertor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+      <h2>Currency Converter</h2>
+      <div class="currencyConverter">
+        <select id="fromCurrency">
+          <option value="AUD">AUD</option>
+          <option value="CAD">CAD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="INR">INR</option>
+          <option value="JPY">JPY</option>
+          <option value="USD" selected>USD</option>
+          <option value="KWD">KWD</option>
+          <option value="AED">AED</option>
+          <option value="VND">VND</option>
+          <option value="ZWL">ZWL</option>
+        </select>
+        <input type="number" id="firstVal" value="1" min="0">
+      </div>
+
+      <div class="currencyConverter">
+        <select id="toCurrency">
+          <option value="AUD">AUD</option>
+          <option value="CAD">CAD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="INR" selected>INR</option>
+          <option value="JPY">JPY</option>
+          <option value="USD">USD</option>
+          <option value="KWD">KWD</option>
+          <option value="AED">AED</option>
+          <option value="VND">VND</option>
+          <option value="ZWL">ZWL</option>
+        </select>
+        <input type="number" id="secondVal" disabled>
+      </div>
+
+      <p class="exchangeRate" id="exchangeRate">1 USD = 138.5802 JPY</p>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
